@@ -1,15 +1,12 @@
 ---
-# vars file for springboot instance
+# Internal variables for springboot instance
+
+springboot_instance__run_handlers: true
 
 # systemd service unit name
 springboot_instance__service_name: "springboot@{{ springboot_instance__appname }}"
 
-# keywords for audit rules
-springboot_instance__audit_keyword_read: ""
-springboot_instance__audit_keyword_write: ""
-
 # Directories where the Springboot app is deployed, and where it works
-springboot_instance__appbase: "/opt/springboot/{{ springboot_instance__appname }}"
 springboot_instance__appbase_mode: "0750"
 
 springboot_instance__service_env_filename: "/opt/springboot/{{ springboot_instance__appname }}/env"

@@ -1,5 +1,8 @@
 ---
-# Definition of defaults file for ansible-role-springboot_instance
+# Definition of defaults for ansible-role-springboot_instance
+
+# Directories where the Springboot app is deployed, and where it works
+springboot_instance__appbase: "/opt/springboot/{{ springboot_instance__appname }}"
 
 springboot_instance__become: true
 
@@ -8,7 +11,6 @@ springboot_instance__conf_src: "{{ playbook_dir }}/files/conf"
 
 springboot_instance__app_main_config_file: "application.properties"
 
-springboot_instance__run_handlers: true
 springboot_instance__cleanup_entire_workdir: false
 springboot_instance__extra_files_dest: "{{ springboot_instance__jar_location }}"
 

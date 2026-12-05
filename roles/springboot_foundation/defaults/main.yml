@@ -10,4 +10,15 @@ springboot_foundation__systemd_target_enabled: true
 
 springboot_foundation__default_fs_size_g: 1
 
+springboot_foundation__dedicated_lv_opt: true
+springboot_foundation__dedicated_vg_opt: ~
+
+springboot_foundation__dedicated_lv_srv: true
+springboot_foundation__dedicated_vg_srv: ~
+
+springboot_foundation__dedicated_lv_log: true
+springboot_foundation__dedicated_vg_log: ~
+
+springboot_foundation__fstype: "xfs"
+
 ...
